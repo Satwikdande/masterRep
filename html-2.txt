@@ -1,0 +1,16 @@
+<html>
+<body>
+<h2>Even or Odd</h2>
+<%
+int n = 15;
+if(n % 2 == 0)
+{
+    out.println(n + " is Even Number");
+}
+else
+{
+    out.println(n + " is Odd Number");
+}
+%>
+</body>
+</html>
